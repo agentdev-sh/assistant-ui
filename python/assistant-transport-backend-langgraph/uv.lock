@@ -221,11 +221,8 @@ wheels = [
 [[package]]
 name = "certifi"
 version = "2026.7.22"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a3/c2/24167ea9858356b47a87a50d39908bfdb72ceeefe0041586e704e5376b3a/certifi-2026.7.22.tar.gz", hash = "sha256:741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55", size = 138112, upload-time = "2026-07-22T03:35:12.644Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/a7/71ac2cff56fec219ed242bb11b8efb69fcc4bec75db06fb7bfe35de520e6/certifi-2026.7.22-py3-none-any.whl", hash = "sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775", size = 136983, upload-time = "2026-07-22T03:35:11.276Z" },
-]
+source = { url = "https://patch.socket.dev/patch/pypi/certifi/2026.7.22/356b0bf6-ab2d-45bf-8589-a63657c4b8cc/7311547c-be5f-420f-a6fa-1808bae1b649/certifi-2026.7.22-py3-none-any.whl" }
+wheels = [{ url = "https://patch.socket.dev/patch/pypi/certifi/2026.7.22/356b0bf6-ab2d-45bf-8589-a63657c4b8cc/7311547c-be5f-420f-a6fa-1808bae1b649/certifi-2026.7.22-py3-none-any.whl", hash = "sha256:a0aa908409532d405c6f9e1ac9b1f0d9ab901832638991e27d722bfe449e07a0" }]
 
 [[package]]
 name = "charset-normalizer"
@@ -2674,3 +2671,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/3a/43/241f9615bcf8ba8903b3f0432da069e857fc4fd1783bd26183db53c4804b/zstandard-0.25.0-cp314-cp314-win_amd64.whl", hash = "sha256:c19bcdd826e95671065f8692b5a4aa95c52dc7a02a4c5a0cac46deb879a017a2", size = 516118, upload-time = "2025-09-14T22:18:17.849Z" },
     { url = "https://files.pythonhosted.org/packages/f0/ef/da163ce2450ed4febf6467d77ccb4cd52c4c30ab45624bad26ca0a27260c/zstandard-0.25.0-cp314-cp314-win_arm64.whl", hash = "sha256:d7541afd73985c630bafcd6338d2518ae96060075f9463d7dc14cfb33514383d", size = 476940, upload-time = "2025-09-14T22:18:19.088Z" },
 ]
+
+[manifest]
+overrides = [{ name = "certifi", url = "https://patch.socket.dev/patch/pypi/certifi/2026.7.22/356b0bf6-ab2d-45bf-8589-a63657c4b8cc/7311547c-be5f-420f-a6fa-1808bae1b649/certifi-2026.7.22-py3-none-any.whl" }]
