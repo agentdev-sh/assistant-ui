@@ -47,3 +47,19 @@ allowBuilds:
   react-grab: false
   sqlite3@5.1.7: true
   vue-demi: false
+namedRegistries:
+  socket-29e1b207: https://patch.socket.dev/patch/npm/tar/6.2.1/fc91de59-c117-47a4-8e55-049261a6b140/29e1b207-e788-4240-a91e-6095a3f84acd/
+  socket-40bc1980: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/266fae1d-0e6c-4225-9b0e-136781fb33e6/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/
+  socket-4cb22b5b: https://patch.socket.dev/patch/npm/tinypool/2.1.0/c7191038-56f2-40cd-a210-b4338f1a46f1/4cb22b5b-8d63-4ee7-9501-40f629141e56/
+  socket-5435d265: https://patch.socket.dev/patch/npm/shell-quote/1.10.0/e4b45f0c-71a2-4bc6-9fe4-0378e1dd2288/5435d265-a4db-4af9-8e1f-95b2dfdfd475/
+  socket-6f1e1560: https://patch.socket.dev/patch/npm/shell-quote/1.9.0/109b9fb2-df09-4d6b-b612-de00ec76a1b3/6f1e1560-4173-49e2-a63c-7d9e73fabde1/
+  socket-82d96e39: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/
+  socket-ab193344: https://patch.socket.dev/patch/npm/tar/7.5.7/53440bf1-3882-4cd0-b401-12eac1526e41/ab193344-c881-494f-88a9-cd266c41005f/
+overrides:
+  '@simple-git/argv-parser@1.1.1': 'socket-40bc1980:1.1.1'
+  'proxy-addr@2.0.7': 'socket-82d96e39:2.0.7'
+  'shell-quote@1.10.0': 'socket-5435d265:1.10.0'
+  'shell-quote@1.9.0': 'socket-6f1e1560:1.9.0'
+  'tar@6.2.1': 'socket-29e1b207:6.2.1'
+  'tar@7.5.7': 'socket-ab193344:7.5.7'
+  'tinypool@2.1.0': 'socket-4cb22b5b:2.1.0'
